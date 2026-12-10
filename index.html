@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Siumak Family｜日本古美術代投 Japanese Antique Auction Bidding</title>
+<meta name="description" content="由日本法人直接代香港客人競投京都古美術拍賣。Japanese antique auction bidding service for Hong Kong collectors.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600;700&family=Noto+Serif+TC:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --washi:#f4efe4;
+    --washi-deep:#ebe3d2;
+    --sumi:#1f1d1a;
+    --sumi-soft:#4a4640;
+    --shu:#b5382a;        /* vermilion */
+    --kin:#a8874a;        /* muted gold */
+    --line:#cfc4ae;
+    --serif: "Noto Serif TC","Noto Serif JP","Hiragino Mincho ProN","Yu Mincho","PMingLiU",serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:var(--serif);
+    color:var(--sumi);
+    background:var(--washi);
+    background-image:
+      radial-gradient(rgba(120,100,70,.05) 1px, transparent 1px),
+      radial-gradient(rgba(120,100,70,.04) 1px, transparent 1px);
+    background-size:7px 7px, 13px 13px;
+    background-position:0 0, 3px 5px;
+    line-height:1.9;
+    letter-spacing:.04em;
+  }
+  a{color:inherit}
+
+  /* ---------- header ---------- */
+  header{
+    position:sticky;top:0;z-index:10;
+    background:rgba(244,239,228,.92);
+    backdrop-filter:blur(6px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{
+    max-width:1100px;margin:0 auto;padding:14px 24px;
+    display:flex;align-items:center;justify-content:space-between;gap:16px;
+  }
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .seal-sm{
+    width:38px;height:38px;border:2px solid var(--shu);color:var(--shu);
+    display:grid;place-items:center;font-weight:700;font-size:20px;border-radius:4px;
+    transform:rotate(-3deg);
+  }
+  .brand-name{font-size:18px;font-weight:600;letter-spacing:.12em}
+  .brand-name small{display:block;font-size:11px;color:var(--sumi-soft);letter-spacing:.2em}
+  nav a{
+    text-decoration:none;font-size:14px;margin-left:22px;color:var(--sumi-soft);
+    padding-bottom:3px;border-bottom:1px solid transparent;transition:.2s;
+  }
+  nav a:hover{color:var(--shu);border-color:var(--shu)}
+
+  /* ---------- hero ---------- */
+  .hero{
+    max-width:1100px;margin:0 auto;padding:90px 24px 110px;
+    display:grid;grid-template-columns:1fr auto;gap:60px;align-items:center;
+    position:relative;
+  }
+  .hero::before{ /* ensō brush circle */
+    content:"";position:absolute;right:8%;top:40px;width:420px;height:420px;
+    border-radius:50%;
+    border:14px solid rgba(31,29,26,.06);
+    border-left-color:transparent;
+    transform:rotate(-35deg);
+    pointer-events:none;
+  }
+  .eyebrow{color:var(--shu);font-size:13px;letter-spacing:.35em;margin-bottom:18px}
+  .hero h1{font-size:clamp(34px,5vw,56px);font-weight:700;line-height:1.35;letter-spacing:.08em}
+  .hero h1 span{display:block;font-size:.42em;font-weight:400;color:var(--sumi-soft);letter-spacing:.18em;margin-top:14px}
+  .hero p.lead{margin-top:28px;max-width:540px;color:var(--sumi-soft);font-size:16px}
+  .soon{
+    display:inline-flex;align-items:center;gap:10px;margin-top:34px;
+    border:1px solid var(--sumi);padding:10px 22px;font-size:14px;letter-spacing:.2em;
+  }
+  .soon i{width:8px;height:8px;background:var(--shu);border-radius:50%;display:inline-block;animation:pulse 2s infinite}
+  @keyframes pulse{50%{opacity:.25}}
+  .vertical{
+    writing-mode:vertical-rl;font-size:30px;font-weight:600;letter-spacing:.35em;
+    border-right:1px solid var(--line);padding-right:28px;height:340px;
+    font-family:"Noto Serif JP",var(--serif);
+    position:relative;
+  }
+  .vertical .seal{
+    writing-mode:horizontal-tb;
+    position:absolute;bottom:-12px;left:-62px;
+    width:58px;height:58px;background:var(--shu);color:var(--washi);
+    display:grid;place-items:center;font-size:15px;line-height:1.15;text-align:center;
+    letter-spacing:0;border-radius:3px;transform:rotate(4deg);
+    box-shadow:0 0 0 2px var(--washi) inset;
+  }
+
+  /* ---------- sections ---------- */
+  section{padding:90px 24px;border-top:1px solid var(--line)}
+  .wrap{max-width:1000px;margin:0 auto}
+  .sec-title{display:flex;align-items:baseline;gap:18px;margin-bottom:46px}
+  .sec-title .num{color:var(--shu);font-size:14px;letter-spacing:.2em}
+  .sec-title h2{font-size:28px;font-weight:600;letter-spacing:.14em}
+  .sec-title h2 small{font-size:13px;font-weight:400;color:var(--sumi-soft);letter-spacing:.25em;margin-left:12px}
+  .sec-title::after{content:"";flex:1;height:1px;background:var(--line);margin-left:10px;transform:translateY(-6px)}
+
+  .about{display:grid;grid-template-columns:1.2fr 1fr;gap:50px}
+  .about p{margin-bottom:18px}
+  .about .en{color:var(--sumi-soft);font-size:14.5px;line-height:1.85}
+  .cats{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+  .cats span{border:1px solid var(--line);padding:4px 14px;font-size:13.5px;background:rgba(255,255,255,.35)}
+
+  /* steps */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line);background:rgba(255,255,255,.3)}
+  .step{padding:32px 24px;border-right:1px solid var(--line);position:relative}
+  .step:last-child{border-right:none}
+  .step .k{font-family:"Noto Serif JP",var(--serif);font-size:42px;color:var(--shu);line-height:1;margin-bottom:18px}
+  .step h3{font-size:17px;font-weight:600;margin-bottom:10px;letter-spacing:.1em}
+  .step p{font-size:14px;color:var(--sumi-soft);line-height:1.8}
+  .step p.en{font-size:12.5px;margin-top:8px}
+
+  /* fees */
+  table{width:100%;border-collapse:collapse;font-size:15px;background:rgba(255,255,255,.35)}
+  th,td{border-bottom:1px solid var(--line);padding:16px 18px;text-align:left;vertical-align:top}
+  th{width:34%;font-weight:600;letter-spacing:.08em}
+  th small,td small{display:block;font-weight:400;color:var(--sumi-soft);font-size:12.5px;letter-spacing:.04em}
+  .note{margin-top:18px;font-size:13px;color:var(--sumi-soft)}
+
+  /* notice */
+  .notice{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  .card{border-left:3px solid var(--shu);padding:18px 22px;background:rgba(255,255,255,.35)}
+  .card h4{font-size:16px;margin-bottom:6px;letter-spacing:.08em}
+  .card p{font-size:14px;color:var(--sumi-soft)}
+
+  /* contact */
+  .contact{
+    text-align:center;background:var(--sumi);color:var(--washi);border-top:none;
+    background-image:radial-gradient(rgba(255,255,255,.03) 1px, transparent 1px);background-size:6px 6px;
+  }
+  .contact .sec-title{justify-content:center}
+  .contact .sec-title::after{display:none}
+  .contact h2 small{color:#bdb4a2}
+  .contact p{color:#d8d0bf;max-width:620px;margin:0 auto 30px}
+  .btn{
+    display:inline-block;background:var(--shu);color:var(--washi);text-decoration:none;
+    padding:14px 40px;letter-spacing:.25em;font-size:15px;border:1px solid var(--shu);transition:.2s;
+  }
+  .btn:hover{background:transparent;color:var(--washi);border-color:var(--washi)}
+  .contact .small{font-size:13px;color:#a89f8d;margin-top:22px}
+
+  footer{
+    background:var(--sumi);color:#a89f8d;font-size:12.5px;text-align:center;
+    padding:26px 24px 34px;border-top:1px solid #3a3631;letter-spacing:.08em;line-height:1.9
+  }
+
+  @media (max-width:860px){
+    nav{display:none}
+    .hero{grid-template-columns:1fr;padding:60px 24px 80px}
+    .hero::before{width:260px;height:260px;right:-40px;top:20px}
+    .vertical{display:none}
+    .about,.notice{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr 1fr}
+    .step:nth-child(2){border-right:none}
+    .step:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  }
+  @media (max-width:520px){
+    .steps{grid-template-columns:1fr}
+    .step{border-right:none;border-bottom:1px solid var(--line)}
+    th{width:42%}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <a class="brand" href="#">
+      <div class="seal-sm">麥</div>
+      <div class="brand-name">SIUMAK FAMILY<small>日本古美術代投</small></div>
+    </a>
+    <nav>
+      <a href="#about">關於</a>
+      <a href="#flow">流程</a>
+      <a href="#fees">費用</a>
+      <a href="#notice">須知</a>
+      <a href="#contact">聯絡</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div>
+    <div class="eyebrow">京都 ・ 古美術 ・ 骨董</div>
+    <h1>代你競投<br>日本古美術拍賣
+      <span>Japanese Antique Auction Bidding for Hong Kong Collectors</span>
+    </h1>
+    <p class="lead">由日本法人直接以日圓參與京都古美術拍賣，替香港藏家遞交投標、付款、辦理出口及運送。茶道具、陶瓷、漆器、書畫、佛教美術，一站代辦。</p>
+    <div class="soon"><i></i>服務即將推出 ・ COMING SOON</div>
+  </div>
+  <div class="vertical">古美術代理入札<div class="seal">麥<br>家</div></div>
+</div>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sec-title"><span class="num">壹</span><h2>關於我們<small>ABOUT</small></h2></div>
+    <div class="about">
+      <div>
+        <p>日本的古美術拍賣多以日文圖錄及書面投標進行，海外買家往往難以參與。Siumak Family 由大阪的日本法人營運，以日本買家身份直接參與競投，並以中文跟進每一個步驟。</p>
+        <p class="en">Many Japanese antique auctions run on Japanese-language catalogues and written bids, which makes them hard to join from overseas. Siumak Family is operated by a company registered in Osaka. We bid as a Japanese buyer on your behalf and handle every step in Chinese and English.</p>
+      </div>
+      <div>
+        <p style="margin-bottom:12px;font-weight:600;letter-spacing:.1em">主要類別</p>
+        <div class="cats">
+          <span>茶道具</span><span>古陶磁</span><span>漆器</span><span>書畫</span>
+          <span>佛教美術</span><span>香道・華道</span><span>明治工藝</span><span>酒器</span>
+          <span>中國・朝鮮美術</span><span>古裂・染織</span><span>民藝</span><span>文房具</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="flow">
+  <div class="wrap">
+    <div class="sec-title"><span class="num">貳</span><h2>代投流程<small>HOW IT WORKS</small></h2></div>
+    <div class="steps">
+      <div class="step">
+        <div class="k">一</div>
+        <h3>選擇拍品</h3>
+        <p>每期圖錄推出後，我們整理拍品資料並提供中文說明。</p>
+        <p class="en">Choose lots from each catalogue, with Chinese notes from us.</p>
+      </div>
+      <div class="step">
+        <div class="k">二</div>
+        <h3>委託出價</h3>
+        <p>截標前告訴我們最高出價並繳付按金，我們代為遞交投標單。</p>
+        <p class="en">Give us your maximum bid and pay a deposit before the deadline.</p>
+      </div>
+      <div class="step">
+        <div class="k">三</div>
+        <h3>結果及付款</h3>
+        <p>公佈結果後通知你。成功投得者繳付餘款，未中標者退回按金。</p>
+        <p class="en">We send the result. Winners pay the balance; other deposits are refunded.</p>
+      </div>
+      <div class="step">
+        <div class="k">四</div>
+        <h3>出口及交收</h3>
+        <p>安排包裝、保險、出口許可及運送，在香港交收。</p>
+        <p class="en">We arrange packing, insurance, export licence and delivery to Hong Kong.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="fees">
+  <div class="wrap">
+    <div class="sec-title"><span class="num">參</span><h2>費用<small>FEES</small></h2></div>
+    <table>
+      <tr><th>落槌價<small>Hammer price</small></th><td>拍賣成交價（日圓）<small>The winning bid, in Japanese yen</small></td></tr>
+      <tr><th>拍賣行佣金<small>Buyer's premium</small></th><td>按拍賣行規定收取，另加日本消費稅<small>Charged at the auction house's published rate, plus Japanese consumption tax</small></td></tr>
+      <tr><th>代投服務費<small>Our service fee</small></th><td>稍後公佈<small>To be announced</small></td></tr>
+      <tr><th>運費及出口費用<small>Shipping &amp; export</small></th><td>包裝、保險、運費及出口許可，按實際報價<small>Packing, insurance, freight and export licence, at cost</small></td></tr>
+      <tr><th>匯率<small>Exchange rate</small></th><td>以付款當日匯率將日圓折算為港幣<small>Yen converted to HKD at the rate on the payment date</small></td></tr>
+    </table>
+    <p class="note">* 推出前會提供詳細收費表及計算器。Full fee table and calculator will be available at launch.</p>
+  </div>
+</section>
+
+<section id="notice">
+  <div class="wrap">
+    <div class="sec-title"><span class="num">肆</span><h2>注意事項<small>PLEASE NOTE</small></h2></div>
+    <div class="notice">
+      <div class="card"><h4>按金</h4><p>每次委託出價均須預先繳付按金。成功投得後不可取消。<br>A deposit is required for every bid. Winning bids cannot be cancelled.</p></div>
+      <div class="card"><h4>拍品現狀</h4><p>拍品以現狀出售，不設退貨。建議細閱圖錄說明或預約預展。<br>Lots are sold as is, with no returns.</p></div>
+      <div class="card"><h4>出口時間</h4><p>出口許可一般需時約一個月，請預留交收時間。<br>Export licences usually take about one month.</p></div>
+      <div class="card"><h4>受限制物品</h4><p>象牙、珊瑚、刀劍等受出入口管制的物品，未必能夠代辦。<br>Ivory, coral, swords and other controlled items may not be accepted.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="sec-title"><h2>聯絡我們<small>CONTACT</small></h2></div>
+    <p>服務即將推出。如有興趣或想了解某件拍品，歡迎電郵查詢，我們會在推出時第一時間通知你。<br>We are launching soon. Email us to register your interest or ask about a lot.</p>
+    <a class="btn" href="mailto:siumak@siumakfamily.com">電郵查詢 ・ EMAIL US</a>
+    <p class="small">siumak@siumakfamily.com</p>
+  </div>
+</section>
+
+<footer>
+  營運：犬・一株式会社（日本・大阪）<br>
+  Operated by Ichi-Inu Co., Ltd., Osaka, Japan<br>
+  © 2026 Siumak Family
+</footer>
+
+</body>
+</html>
