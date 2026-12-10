@@ -136,6 +136,36 @@
   .card h4{font-size:16px;margin-bottom:6px;letter-spacing:.08em}
   .card p{font-size:14px;color:var(--sumi-soft)}
 
+  /* story */
+  .story{display:grid;grid-template-columns:1fr 1.3fr;gap:56px;align-items:start}
+  .name-card{border:1px solid var(--line);background:rgba(255,255,255,.4);padding:34px 30px;position:relative}
+  .name-card .big{font-family:"Noto Serif JP",var(--serif);font-size:54px;letter-spacing:.25em;line-height:1.2}
+  .name-card .read{color:var(--sumi-soft);font-size:13px;letter-spacing:.3em;margin:8px 0 22px}
+  .name-card dl{display:grid;grid-template-columns:auto 1fr;gap:12px 16px;font-size:14px}
+  .name-card dt{font-family:"Noto Serif JP",var(--serif);font-size:22px;color:var(--shu);line-height:1.3}
+  .name-card dd{color:var(--sumi-soft);line-height:1.7}
+  .story-text p{margin-bottom:18px}
+  .story-text .en{color:var(--sumi-soft);font-size:14.5px;line-height:1.85}
+  .story-text blockquote{border-left:2px solid var(--kin);padding:6px 0 6px 18px;margin:26px 0;font-size:17px;letter-spacing:.1em}
+
+  /* why */
+  .why{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .why-item{padding:26px 22px;border-top:2px solid var(--sumi);background:rgba(255,255,255,.3)}
+  .why-item .ic{font-family:"Noto Serif JP",var(--serif);color:var(--shu);font-size:13px;letter-spacing:.3em;margin-bottom:10px}
+  .why-item h3{font-size:17px;font-weight:600;letter-spacing:.1em;margin-bottom:8px}
+  .why-item p{font-size:14px;color:var(--sumi-soft);line-height:1.8}
+  .why-item p.en{font-size:12.5px;margin-top:6px}
+
+  /* faq */
+  .faq details{border-bottom:1px solid var(--line);padding:18px 4px}
+  .faq summary{cursor:pointer;list-style:none;font-size:16px;font-weight:600;letter-spacing:.06em;display:flex;justify-content:space-between;gap:16px}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"＋";color:var(--shu);font-weight:400}
+  .faq details[open] summary::after{content:"－"}
+  .faq summary small{display:block;font-weight:400;font-size:12.5px;color:var(--sumi-soft);letter-spacing:.03em;margin-top:2px}
+  .faq .ans{padding-top:12px;font-size:14.5px;color:var(--sumi-soft);line-height:1.85}
+  .faq .ans .en{font-size:13px;margin-top:6px}
+
   /* contact */
   .contact{
     text-align:center;background:var(--sumi);color:var(--washi);border-top:none;
@@ -162,7 +192,8 @@
     .hero{grid-template-columns:1fr;padding:60px 24px 80px}
     .hero::before{width:260px;height:260px;right:-40px;top:20px}
     .vertical{display:none}
-    .about,.notice{grid-template-columns:1fr}
+    .about,.notice,.story{grid-template-columns:1fr}
+    .why{grid-template-columns:1fr}
     .steps{grid-template-columns:1fr 1fr}
     .step:nth-child(2){border-right:none}
     .step:nth-child(-n+2){border-bottom:1px solid var(--line)}
@@ -183,10 +214,12 @@
       <div class="brand-name">一藏堂 ICHIZODO<small>日本古美術代投</small></div>
     </a>
     <nav>
-      <a href="#about">關於</a>
+      <a href="#story">故事</a>
+      <a href="#about">服務</a>
       <a href="#flow">流程</a>
       <a href="#fees">費用</a>
-      <a href="#notice">須知</a>
+      <a href="#why">優勢</a>
+      <a href="#faq">問答</a>
       <a href="#contact">聯絡</a>
     </nav>
   </div>
@@ -204,9 +237,33 @@
   <div class="vertical">古美術代理入札<div class="seal">一藏<br>堂</div></div>
 </div>
 
+<section id="story">
+  <div class="wrap">
+    <div class="sec-title"><span class="num">壹</span><h2>我們的故事<small>OUR STORY</small></h2></div>
+    <div class="story">
+      <div class="name-card">
+        <div class="big">一藏堂</div>
+        <div class="read">ICHIZŌ-DŌ ・ いちぞうどう</div>
+        <dl>
+          <dt>一</dt><dd>一期一會。每一件古物都獨一無二，相遇只有一次。<br><span style="font-size:12.5px">Ichigo ichie — each piece, and each meeting with it, happens once.</span></dd>
+          <dt>藏</dt><dd>收藏與珍藏。為香港藏家尋找值得留傳的器物。<br><span style="font-size:12.5px">To collect and to treasure — pieces worth keeping.</span></dd>
+          <dt>堂</dt><dd>日本老舖古美術店的傳統稱號，代表信用與用心。<br><span style="font-size:12.5px">The name long used by Japanese antique dealers, standing for trust.</span></dd>
+        </dl>
+      </div>
+      <div class="story-text">
+        <p>日本的古美術拍賣藏著大量茶道具、古陶磁、漆器與書畫，不少精品從未離開過日本。然而圖錄只有日文、投標要以書面遞交、付款與出口手續繁複，令許多香港藏家只能遠觀。</p>
+        <p>一藏堂的團隊往來香港與日本兩地，營運公司犬・一株式會社自 2021 年起在大阪經營。我們熟悉兩地的語言和做事方式，於是決定把這道門打開：由我們以日本買家身份直接參與拍賣，香港藏家只需用中文告訴我們心儀的拍品和出價。</p>
+        <blockquote>一器一會 — 讓每一次相遇，都安心地帶回家。</blockquote>
+        <p class="en">Japan's antique auctions hold remarkable tea wares, ceramics, lacquer and calligraphy, much of which has never left the country. But Japanese-only catalogues, written bids, and the paperwork of payment and export keep many Hong Kong collectors on the outside.</p>
+        <p class="en">Our team works between Hong Kong and Japan, and our operating company, Ichi-Inu Co., Ltd., has been based in Osaka since 2021. Knowing both languages and both ways of doing business, we bid directly as a Japanese buyer — all you need to do is tell us, in Chinese or English, which piece you love and how much you would pay.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="about">
   <div class="wrap">
-    <div class="sec-title"><span class="num">壹</span><h2>關於我們<small>ABOUT</small></h2></div>
+    <div class="sec-title"><span class="num">貳</span><h2>關於服務<small>OUR SERVICE</small></h2></div>
     <div class="about">
       <div>
         <p>日本的古美術拍賣多以日文圖錄及書面投標進行，海外買家往往難以參與。一藏堂由大阪的日本法人營運，以日本買家身份直接參與競投，並以中文跟進每一個步驟。</p>
@@ -226,7 +283,7 @@
 
 <section id="flow">
   <div class="wrap">
-    <div class="sec-title"><span class="num">貳</span><h2>代投流程<small>HOW IT WORKS</small></h2></div>
+    <div class="sec-title"><span class="num">參</span><h2>代投流程<small>HOW IT WORKS</small></h2></div>
     <div class="steps">
       <div class="step">
         <div class="k">一</div>
@@ -258,7 +315,7 @@
 
 <section id="fees">
   <div class="wrap">
-    <div class="sec-title"><span class="num">參</span><h2>費用<small>FEES</small></h2></div>
+    <div class="sec-title"><span class="num">肆</span><h2>費用<small>FEES</small></h2></div>
     <table>
       <tr><th>落槌價<small>Hammer price</small></th><td>拍賣成交價（日圓）<small>The winning bid, in Japanese yen</small></td></tr>
       <tr><th>拍賣行佣金<small>Buyer's premium</small></th><td>按拍賣行規定收取，另加日本消費稅<small>Charged at the auction house's published rate, plus Japanese consumption tax</small></td></tr>
@@ -270,15 +327,51 @@
   </div>
 </section>
 
+<section id="why">
+  <div class="wrap">
+    <div class="sec-title"><span class="num">伍</span><h2>為何選擇一藏堂<small>WHY ICHIZODO</small></h2></div>
+    <div class="why">
+      <div class="why-item"><div class="ic">直</div><h3>日本法人直接競投</h3><p>以大阪註冊公司名義直接參與拍賣，以日圓付款，不經多重轉手。</p><p class="en">We bid directly through our Osaka company and pay in yen — no chain of middlemen.</p></div>
+      <div class="why-item"><div class="ic">語</div><h3>全程中文溝通</h3><p>拍品說明、出價、結果及單據，全部以中文跟進，亦可用英文。</p><p class="en">Lot notes, bidding, results and paperwork — all handled in Chinese or English.</p></div>
+      <div class="why-item"><div class="ic">明</div><h3>收費清楚透明</h3><p>拍賣行佣金、稅項及運費按實際金額列出，服務費另計，不設隱藏收費。</p><p class="en">Auction fees, tax and freight are passed on at cost, with our service fee shown separately.</p></div>
+      <div class="why-item"><div class="ic">運</div><h3>出口運送一站辦妥</h3><p>代辦包裝、保險、出口許可及國際運送，在香港交收。</p><p class="en">Packing, insurance, export licence and shipping arranged through to delivery in Hong Kong.</p></div>
+      <div class="why-item"><div class="ic">信</div><h3>按金制度保障雙方</h3><p>未中標全數退回按金；中標後才收取餘款，流程清晰。</p><p class="en">Deposits are refunded in full if you don't win; the balance is only due on a winning bid.</p></div>
+      <div class="why-item"><div class="ic">選</div><h3>每期精選推介</h3><p>每期圖錄推出後，我們整理值得留意的拍品，以中文介紹。</p><p class="en">With each new catalogue we highlight noteworthy lots, introduced in Chinese.</p></div>
+    </div>
+  </div>
+</section>
+
 <section id="notice">
   <div class="wrap">
-    <div class="sec-title"><span class="num">肆</span><h2>注意事項<small>PLEASE NOTE</small></h2></div>
+    <div class="sec-title"><span class="num">陸</span><h2>注意事項<small>PLEASE NOTE</small></h2></div>
     <div class="notice">
       <div class="card"><h4>按金</h4><p>每次委託出價均須預先繳付按金。成功投得後不可取消。<br>A deposit is required for every bid. Winning bids cannot be cancelled.</p></div>
       <div class="card"><h4>拍品現狀</h4><p>拍品以現狀出售，不設退貨。建議細閱圖錄說明或預約預展。<br>Lots are sold as is, with no returns.</p></div>
       <div class="card"><h4>出口時間</h4><p>出口許可一般需時約一個月，請預留交收時間。<br>Export licences usually take about one month.</p></div>
       <div class="card"><h4>受限制物品</h4><p>象牙、珊瑚、刀劍等受出入口管制的物品，未必能夠代辦。<br>Ivory, coral, swords and other controlled items may not be accepted.</p></div>
     </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap faq">
+    <div class="sec-title"><span class="num">柒</span><h2>常見問題<small>FAQ</small></h2></div>
+    <details><summary><span>我不懂日文，可以參與嗎？<small>I don't read Japanese. Can I still take part?</small></span></summary>
+      <div class="ans">可以。拍品資料、出價及所有溝通均由我們以中文處理。<p class="en">Yes. We handle lot information, bidding and all communication in Chinese or English.</p></div></details>
+    <details><summary><span>怎樣出價？<small>How do I bid?</small></span></summary>
+      <div class="ans">日本古美術拍賣多數以書面「默標」進行。截標前告訴我們拍品編號及你願意付的最高價，並繳付按金，我們便以公司名義代為遞交投標單。<p class="en">Most Japanese antique auctions use sealed written bids. Before the deadline, send us the lot number and your maximum price with a deposit, and we submit the bidding sheet for you.</p></div></details>
+    <details><summary><span>總共要付多少錢？<small>What will I pay in total?</small></span></summary>
+      <div class="ans">總額包括：落槌價、拍賣行佣金及日本消費稅、我們的代投服務費、包裝運費及出口費用。日圓按付款當日匯率折算港幣。出價前我們會先提供估算。<p class="en">The total is the hammer price, the auction house's buyer's premium and Japanese consumption tax, our service fee, and packing, shipping and export costs, converted from yen at the payment-date rate. We give you an estimate before you bid.</p></div></details>
+    <details><summary><span>按金是多少？沒有中標怎麼辦？<small>How much is the deposit, and what if I don't win?</small></span></summary>
+      <div class="ans">按金金額會因應出價而定，詳情將於服務推出時公佈。如未能中標，按金全數退回。<p class="en">The deposit depends on your bid; details will be announced at launch. If you don't win, it is refunded in full.</p></div></details>
+    <details><summary><span>可以先看實物嗎？<small>Can I see the piece before bidding?</small></span></summary>
+      <div class="ans">拍賣行一般會在截標前舉行預展。我們可以代為查詢預展安排，亦可提供圖錄上的相片及說明。<p class="en">Auction houses usually hold a preview before the deadline. We can check the preview arrangements for you and share the catalogue photos and descriptions.</p></div></details>
+    <details><summary><span>多久可以收到拍品？<small>How long until I receive my piece?</small></span></summary>
+      <div class="ans">付款後需辦理出口許可，一般約需一個月，之後再加上運送時間。<p class="en">After payment, the export licence usually takes about a month, plus shipping time.</p></div></details>
+    <details><summary><span>可以退貨嗎？<small>Can I return an item?</small></span></summary>
+      <div class="ans">拍品以現狀出售，成交後不能取消或退貨，請在出價前細閱說明。<p class="en">Lots are sold as is; winning bids cannot be cancelled or returned. Please read the description carefully before bidding.</p></div></details>
+    <details><summary><span>你們會鑑定真偽嗎？<small>Do you authenticate items?</small></span></summary>
+      <div class="ans">一藏堂提供代投服務，並不提供鑑定。拍品資料以拍賣行的說明為準。<p class="en">Ichizodo is a bidding service and does not provide authentication. Lot details are as described by the auction house.</p></div></details>
   </div>
 </section>
 
