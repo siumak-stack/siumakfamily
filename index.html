@@ -158,6 +158,31 @@
   .why-item p.en{font-size:12.5px;margin-top:6px}
 
   /* faq */
+  .auc{display:grid;grid-template-columns:1.15fr 1fr;gap:28px}
+  .auc-main{border:1px solid var(--line);background:rgba(255,255,255,.4);padding:30px 30px 26px}
+  .auc-main .org{color:var(--shu);font-size:13px;letter-spacing:.3em}
+  .auc-main h3{font-size:26px;font-weight:700;letter-spacing:.1em;margin:8px 0 6px}
+  .auc-main .feat{font-size:14.5px;color:var(--sumi-soft);margin-bottom:18px}
+  .auc-links{display:flex;flex-wrap:wrap;gap:10px}
+  .auc-links a{border:1px solid var(--sumi);padding:7px 14px;font-size:13.5px;text-decoration:none;color:var(--sumi);letter-spacing:.06em}
+  .auc-links a:hover{background:var(--sumi);color:#f4efe4}
+  .auc table{width:100%;border-collapse:collapse;font-size:14px}
+  .auc th{text-align:left;font-weight:600;padding:11px 10px 11px 0;border-bottom:1px solid var(--line);white-space:nowrap;vertical-align:top;letter-spacing:.06em}
+  .auc td{padding:11px 0;border-bottom:1px solid var(--line);color:var(--sumi-soft);line-height:1.7}
+  .auc tr.key th,.auc tr.key td{color:var(--shu);font-weight:700}
+  @media(max-width:760px){.auc{grid-template-columns:1fr}}
+  .picks{margin-top:34px}
+  .picks h3{font-size:18px;font-weight:600;letter-spacing:.12em;margin-bottom:14px}
+  .picks h3 small{font-size:12.5px;font-weight:400;color:var(--sumi-soft);letter-spacing:.2em;margin-left:10px}
+  .pick-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border:1px solid var(--line);background:rgba(255,255,255,.35)}
+  .pick{padding:16px 20px;border-bottom:1px solid var(--line);display:grid;grid-template-columns:72px 1fr auto;gap:12px;align-items:baseline}
+  .pick:nth-child(odd){border-right:1px solid var(--line)}
+  .pick .lot{color:var(--shu);font-size:13px;letter-spacing:.08em}
+  .pick .nm{font-size:15px;font-weight:600;line-height:1.5}
+  .pick .nm span{display:block;font-weight:400;font-size:12.5px;color:var(--sumi-soft)}
+  .pick .px{text-align:right;font-size:14px;white-space:nowrap}
+  .pick .px span{display:block;font-size:12px;color:var(--sumi-soft)}
+  @media(max-width:760px){.pick-grid{grid-template-columns:1fr}.pick:nth-child(odd){border-right:none}}
   .faq details{border-bottom:1px solid var(--line);padding:18px 4px}
   .faq summary{cursor:pointer;list-style:none;font-size:16px;font-weight:600;letter-spacing:.06em;display:flex;justify-content:space-between;gap:16px}
   .faq summary::-webkit-details-marker{display:none}
@@ -215,6 +240,7 @@
       <div class="brand-name">一藏堂 ICHIZODO<small>日本古美術代投</small></div>
     </a>
     <nav>
+      <a href="#auction">拍賣</a>
       <a href="#story">故事</a>
       <a href="#about">服務</a>
       <a href="#flow">流程</a>
@@ -237,6 +263,42 @@
   </div>
   <div class="vertical">古美術代理入札<span class="hexlogo" style="position:relative;display:inline-block;width:84px;height:73px;flex:none;position:absolute;bottom:-20px;left:-74px;writing-mode:horizontal-tb;letter-spacing:0" role="img" aria-label="一蔵堂 logo"><svg width="84" height="73" viewBox="0 0 272 235.56" aria-hidden="true" style="position:absolute;inset:0"><polygon points="272.00,117.78 204.00,235.56 68.00,235.56 0.00,117.78 68.00,0.00 204.00,0.00" fill="#b5382a"></polygon><polygon points="258.14,117.78 197.07,223.56 74.93,223.56 13.86,117.78 74.93,12.00 197.07,12.00" fill="none" stroke="#f4efe4" stroke-width="3.9"></polygon></svg><span style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><span style="writing-mode:vertical-rl;color:#f4efe4;font-family:'Noto Serif JP',serif;font-weight:700;font-size:19px;line-height:1;letter-spacing:0">一蔵堂</span></span></span></div>
 </div>
+
+<section id="auction">
+  <div class="wrap">
+    <div class="sec-title"><span class="num">新</span><h2>最新拍賣<small>NEXT AUCTION</small></h2></div>
+    <div class="auc">
+      <div class="auc-main">
+        <div class="org">京都 ・ 古裂會 KOGIRE-KAI</div>
+        <h3>第152回 入札オークション</h3>
+        <p class="feat">特集：有職 ・ 清華譜（100萬日圓以上精品）<br><span style="font-size:13px">Auction No. 152 ・ Featured: Yūsoku and the Seikafu selection (lots from ¥1 million)</span></p>
+        <p style="font-size:14px;margin-bottom:6px;letter-spacing:.06em">想看圖錄？DM 或電郵我們索取中文拍品資料。</p>
+        <p style="font-size:13px;color:var(--sumi-soft);margin-bottom:6px">Want the catalogue? Message or email us for lot details in Chinese.</p>
+        <p class="note">看中心儀拍品？把拍品編號告訴我們，即可提供中文說明及報價。<br>Found a lot you like? Send us the lot number for Chinese notes and a quote.</p>
+      </div>
+      <table>
+        <tr><th>京都預展<br><span style="font-weight:400;font-size:12px">Kyoto preview</span></th><td>2027年1月14日（四）10:00–17:00<br>1月15日（五）10:00–15:00<br>京都市勸業館 Miyako Messe 1F</td></tr>
+        <tr><th>東京預展<br><span style="font-weight:400;font-size:12px">Tokyo preview</span></th><td>2027年1月18日（一）12:00–18:00<br>1月19日（二）10:00–16:00<br>東京王子大飯店 Tokyo Prince Hotel 11F</td></tr>
+        <tr class="key"><th>一藏堂委託截止<br><span style="font-weight:400;font-size:12px">Our bid deadline</span></th><td>2027年1月17日（日）<br><span style="font-weight:400">出價及全數付款須於此日前完成</span></td></tr>
+        <tr><th>拍賣行截標<br><span style="font-weight:400;font-size:12px">Auction deadline</span></th><td>2027年1月21日（四）書面投標必須寄達</td></tr>
+      </table>
+    </div>
+    <div class="picks">
+      <h3>一藏堂精選拍品<small>OUR PICKS</small></h3>
+      <div class="pick-grid">
+          <div class="pick"><div class="lot">G-024</div><div class="nm">永樂妙全 鹿繪茶碗<span>山元春挙繪付 ・ 銘「吹雪」・ 共箱</span></div><div class="px">¥72,000～<span>約 HK$3,500</span></div></div>
+          <div class="pick"><div class="lot">G-023</div><div class="nm">惺入（樂家十三代）赤茶碗<span>銘「四季ノ友」・ 即中斎箱書</span></div><div class="px">¥100,000～<span>約 HK$4,900</span></div></div>
+          <div class="pick"><div class="lot">G-019</div><div class="nm">薩摩色繪秋草文茶碗<span>鵬雲斎箱書</span></div><div class="px">¥200,000～<span>約 HK$9,800</span></div></div>
+          <div class="pick"><div class="lot">G-015</div><div class="nm">玄々斎 手捏黑茶碗<span>銘「東籬」・ 共箱 ・ 仕覆</span></div><div class="px">¥250,000～<span>約 HK$12,200</span></div></div>
+          <div class="pick"><div class="lot">CN-057</div><div class="nm">色繪染付茶壺<span>「咸豐辛亥（1851）」底款</span></div><div class="px">¥100,000～<span>約 HK$4,900</span></div></div>
+          <div class="pick"><div class="lot">CN-076</div><div class="nm">壽山石獅子鈕印<span>印文「安樂長生」</span></div><div class="px">¥200,000～<span>約 HK$9,800</span></div></div>
+          <div class="pick"><div class="lot">P-007</div><div class="nm">青貝瓜文丸香合<span>時代識箱</span></div><div class="px">¥120,000～<span>約 HK$5,900</span></div></div>
+          <div class="pick"><div class="lot">O-026</div><div class="nm">仁清款 色繪躑躅文香爐<span>附銀火舍 ・ 識箱</span></div><div class="px">¥250,000～<span>約 HK$12,200</span></div></div>
+      </div>
+      <p class="note">價格為起標價（¥～），並非成交價；港幣為參考匯率約數。拍品均有年代損耗，真偽及狀況以實物為準，拍賣行不保證真贋。DM 我們拍品編號，即可索取中文說明、相片及代投報價。<br>Prices are starting bids, not hammer prices; HK$ figures are approximate. Lots are sold as seen, without guarantee of authenticity. Send us the lot number for Chinese notes, photos and a bidding quote.</p>
+    </div>
+  </div>
+</section>
 
 <section id="story">
   <div class="wrap">
